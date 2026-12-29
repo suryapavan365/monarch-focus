@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://monarchfocus.app/schemas/remote_config.schema.json",
+  "title": "Monarch Focus Remote Config",
+  "description": "Schema for optional HTTPS-hosted theme packs, focus quotes, and version update metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "latestVersionCode",
+    "latestVersionName",
+    "updateMessage",
+    "updateUrl",
+    "quotes",
+    "extraThemes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "latestVersionCode": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "latestVersionName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "updateMessage": {
+      "type": "string",
+      "maxLength": 280
+    },
+    "updateUrl": {
+      "type": "string",
+      "maxLength": 512,
+      "pattern": "^$|^https://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/.*)?$"
+    },
+    "quotes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "maxItems": 100
+    },
+    "extraThemes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/themeSpec"
+      },
+      "maxItems": 20
+    }
+  },
+  "$defs": {
+    "hexColor": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "themeSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "subtitle",
+        "vibeTag",
+        "bgHex",
+        "surfaceHex",
+        "surfaceElevatedHex",
+        "primaryHex",
+        "secondaryHex",
+        "accentHex",
+        "textPrimaryHex",
+        "textMutedHex",
+        "rankTitles",
+        "quotes",
+        "isRemote"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]{2,40}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48
+        },
+        "subtitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "vibeTag": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20
+        },
+        "bgHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "surfaceHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "surfaceElevatedHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "primaryHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "secondaryHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "accentHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "textPrimaryHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "textMutedHex": {
+          "$ref": "#/$defs/hexColor"
+        },
+        "rankTitles": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        },
+        "quotes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          }
+        },
+        "isRemote": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

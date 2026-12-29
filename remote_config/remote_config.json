@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "latestVersionCode": 3,
+  "latestVersionName": "2.1.0",
+  "updateMessage": "You are running the latest release of Monarch Focus. New seasonal themes and focus quotes will appear here.",
+  "updateUrl": "",
+  "quotes": [
+    "Every unbroken minute sharpens the will more than an hour of half-attention.",
+    "Seal the noise outside the gate. Inside this timer, only the craft exists.",
+    "Strength is forged in the quiet minutes no one watches.",
+    "One breath, one task, one decisive strike against distraction.",
+    "Hold the line until the clock hits zero. Your future self collects the reward.",
+    "A scattered mind fights ten battles at once; a locked mind finishes the one that matters.",
+    "Let the urge to check pass like wind against stone.",
+    "Discipline is not punishment. It is keeping the promise you made before the timer started.",
+    "Small trials completed daily build a rank no shortcut can buy.",
+    "Step back into stillness. Clarity returns the moment you stop looking away."
+  ],
+  "extraThemes": [
+    {
+      "id": "blade_mist",
+      "name": "Blade Mist",
+      "subtitle": "Steel clarity in quiet fog",
+      "vibeTag": "MIST",
+      "bgHex": "#060B0E",
+      "surfaceHex": "#0D161B",
+      "surfaceElevatedHex": "#14222A",
+      "primaryHex": "#2DD4BF",
+      "secondaryHex": "#64748B",
+      "accentHex": "#67E8F9",
+      "textPrimaryHex": "#F0FDFA",
+      "textMutedHex": "#94A3B8",
+      "rankTitles": [
+        "Fog Walker",
+        "Iron Blade",
+        "Quiet Edge",
+        "Gale Form",
+        "Storm Form",
+        "Still Water",
+        "Mist Sovereign"
+      ],
+      "quotes": [
+        "Move cleanly through the fog. Do only the work in front of you.",
+        "When the water goes completely still, every detail turns sharp.",
+        "One crisp cut outperforms a hundred hurried swings.",
+        "Silence the static and let steady focus draw the edge."
+      ],
+      "isRemote": true
+    }
+  ]
+}

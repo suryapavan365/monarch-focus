@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monarch Focus</string>
+    <string name="accessibility_service_label">Monarch Focus Guard</string>
+    <string name="accessibility_service_summary">Returns you to your active focus timer when you switch to another app while keeping phone calls and emergency dialing accessible.</string>
+    <string name="accessibility_service_description">Monarch Focus Guard is used solely to support your user-initiated focus lock sessions. During an active focus session, it checks only the package name of the foreground app window so it can bring back your focus timer if another app opens. Phone dialer, incoming call screens, and emergency dialing always remain allowed. Monarch Focus does not read screen text, tap controls, collect personal data, or send any app activity off your device. You can disable this service at any time in Android Accessibility Settings.</string>
+    <string name="device_admin_label">Monarch Focus Uninstall Protection</string>
+    <string name="device_admin_description">Optional safeguard that asks for confirmation before uninstalling Monarch Focus. It requests zero device wipe, password, or lock policies and can be disabled anytime in Shield settings.</string>
+</resources>

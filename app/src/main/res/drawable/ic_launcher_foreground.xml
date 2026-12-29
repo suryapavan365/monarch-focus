@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer hexagonal seal ring inside adaptive icon safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L80.8,38.5 L80.8,69.5 L54,85 L27.2,69.5 L27.2,38.5 Z"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="81"
+                android:endY="85"
+                android:startX="27"
+                android:startY="23"
+                android:type="linear">
+                <item
+                    android:color="#38BDF8"
+                    android:offset="0" />
+                <item
+                    android:color="#7C3AED"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper left crystal facet -->
+    <path android:pathData="M54,31 L35.5,46 L54,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="54"
+                android:startX="35.5"
+                android:startY="31"
+                android:type="linear">
+                <item
+                    android:color="#38BDF8"
+                    android:offset="0" />
+                <item
+                    android:color="#22D3EE"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper right crystal facet -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,31 L72.5,46 L54,54 Z" />
+
+    <!-- Lower left crystal facet -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:fillAlpha="0.92"
+        android:pathData="M35.5,46 L54,77 L54,54 Z" />
+
+    <!-- Lower right crystal facet -->
+    <path android:pathData="M72.5,46 L54,77 L54,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="77"
+                android:startX="72.5"
+                android:startY="46"
+                android:type="linear">
+                <item
+                    android:color="#6D28D9"
+                    android:offset="0" />
+                <item
+                    android:color="#38BDF8"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp inner highlight diamond -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:fillAlpha="0.9"
+        android:pathData="M54,45 L60,54 L54,63 L48,54 Z" />
+    <path
+        android:fillColor="#07090F"
+        android:fillAlpha="0.88"
+        android:pathData="M54,49.5 L57,54 L54,58.5 L51,54 Z" />
+</vector>
